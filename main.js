@@ -202,7 +202,7 @@
           tl.to(L.cores[i], { opacity: 1, duration: 0.1 }, at);
           tl.to(g, { keyframes: [{ opacity: 1, duration: 0.07 }, { opacity: 0.3, duration: 0.06 }, { opacity: 1, duration: 0.16 }] }, at);
         });
-        tl.to(ins, { opacity: 1, y: 0, duration: 0.7, ease: 'power2.out', stagger: 0.1 }, t0 + L.glows.length * 0.08 + 0.05);
+        tl.to(ins, { opacity: 1, y: 0, duration: 0.7, ease: 'power2.out', stagger: 0.08 }, 0.7);
         tl.add(function () { breathe(L); });
         setTimeout(function () { if (tl.progress() < 1) tl.progress(1); }, 4500);
       }
